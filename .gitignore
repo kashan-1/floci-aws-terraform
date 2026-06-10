@@ -1,0 +1,40 @@
+# -------------------------
+# Terraform
+# -------------------------
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform CLI config
+.terraformrc
+terraform.rc
+
+# Plan files (if you save them)
+*.tfplan
+
+# -------------------------
+# AWS / Keys / Secrets
+# -------------------------
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Environment files (optional but common)
+.env
+.env.*
+
+# -------------------------
+# OS / Editor junk
+# -------------------------
+.DS_Store
+.vscode/
+.idea/
+*.swp
